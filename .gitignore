@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/
+model.pkl
+model_metrics.json
+airflow_home/
+airflow_env.sh
+logs/
